@@ -1,0 +1,119 @@
+EDANUR ATLI
+
+dizi=['ali','eren','metin','burak']
+print(len(dizi))
+
+ÇIKTI: 4
+------------------------------------------------
+dizi=['ali','eren','metin','burak']
+sayac=0
+while True:
+    print(dizi[sayac])
+
+ÇIKTI: //sürekli// Ali
+
+------------------------------------------------
+
+dizi=['ali','eren','metin','burak']
+sayac=0
+while True:
+    print(sayac)
+
+ÇIKTI: //sürekli// 0
+
+------------------------------------------------
+
+dizi=['ali','eren','metin','burak']
+sayac=0
+while True:
+    print(dizi[sayac])
+    sayac=sayac+1
+
+ÇIKTI:  ali
+	eren
+	metin
+	burak
+
+*bitince hata verdi bundan dolayı try except kullandik.
+------------------------------------------------
+
+TRY:DENE
+
+EXCEPT:YOKSAY
+
+------------------------------------------------
+
+try:
+    dizi=['ali','eren','metin','burak']
+    sayac=0
+    while True:
+        print(dizi[sayac])
+        sayac=sayac+1
+except:
+    pass
+
+ÇIKTI:ali
+      eren
+      metin
+      burak
+
+------------------------------------------------
+
+try:
+    dizi=['ali','eren','metin','burak']
+    sayac=0
+    while True:
+        print(dizi[sayac])
+        print(sayac)
+        sayac=sayac+1
+except:
+    pass
+
+ÇIKTI:
+ali
+0
+eren
+1
+metin
+2
+burak
+3
+
+------------------------------------------------
+
+try:
+    dizi=['ali','eren','metin','burak']
+    sayac=0
+    while True:
+        print(dizi[sayac])
+        #print[sayac]
+        sayac=sayac+1
+except:
+    print(sayac)
+    pass
+
+ÇIKTI:
+ali
+eren
+metin
+burak
+4
+
+------------------------------------------------
+
+dizi=['ali','eren','metin','burak']
+sayac=0
+try:
+    while True:
+    x=listem[sayac]
+    sayac+1
+except:
+    print(sayac)
+
+ÇIKTI: 4
+
+
+------------------------------------------------
+WHİLE TRUE
+TRADE
+
